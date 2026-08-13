@@ -1,0 +1,269 @@
+{
+  "tema": "pulmao",
+  "temaRotulo": "Pulmón y vías respiratorias",
+  "geradoEm": "2026-08-13T00:38:08.310Z",
+  "modelo": "curadoria-manual",
+  "versaoPrompt": 0,
+  "perguntas": [
+    {
+      "id": "4336455",
+      "imagem": {
+        "arquivo": "4336455-small-cell-carcinoma-of-the-lung.jpg",
+        "imagemUrl": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Small_cell_carcinoma_of_the_lung.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+      },
+      "atribuicao": {
+        "autor": "The Armed Forces Institute of Pathology (AFIP)",
+        "licenca": "Public domain",
+        "licencaUrl": null,
+        "paginaCommons": "https://commons.wikimedia.org/wiki/File:Small_cell_carcinoma_of_the_lung.jpg"
+      },
+      "modalidade": "macro",
+      "enunciado": "¿Cuál es el diagnóstico de este hallazgo?",
+      "correta": "Carcinoma de células pequeñas de pulmón",
+      "distratores": [
+        "Bronquiectasias",
+        "Infarto pulmonar hemorrágico",
+        "Hipertensión pulmonar"
+      ],
+      "origemDistratores": "pool",
+      "explicacao": "Tumor con crecimiento peribronquial y perivascular, característico del carcinoma de células pequeñas: el subtipo más ligado al tabaquismo y a la diseminación precoz.",
+      "descricaoOriginal": "LOWER RESPIRATORY TRACT: SMALL CELL CARCINOMA\nCross section of this surgically resected tumor shows peribronchial and perivascular infiltration by a white soft tumor which also involves a hilar lymph node.",
+      "revisar": false,
+      "motivoRevisao": null
+    },
+    {
+      "id": "7621749",
+      "imagem": {
+        "arquivo": "7621749-bronchiectasis.jpg",
+        "imagemUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8f/Bronchiectasis.jpg/1280px-Bronchiectasis.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+      },
+      "atribuicao": {
+        "autor": "Yale Rosen",
+        "licenca": "CC BY-SA 2.0",
+        "licencaUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "paginaCommons": "https://commons.wikimedia.org/wiki/File:Bronchiectasis.jpg"
+      },
+      "modalidade": "macro",
+      "enunciado": "¿Cuál es el diagnóstico de este hallazgo?",
+      "correta": "Bronquiectasias",
+      "distratores": [
+        "Bronconeumonía",
+        "Impactación mucoide bronquial",
+        "Consolidación pulmonar"
+      ],
+      "origemDistratores": "pool",
+      "explicacao": "Dilatación bronquial permanente e irreversible, con bronquios ensanchados visibles hasta la periferia del pulmón.",
+      "descricaoOriginal": "Bronchiectasis",
+      "revisar": false,
+      "motivoRevisao": null
+    },
+    {
+      "id": "7622160",
+      "imagem": {
+        "arquivo": "7622160-bronchopneumonia.jpg",
+        "imagemUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Bronchopneumonia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+      },
+      "atribuicao": {
+        "autor": "Yale Rosen",
+        "licenca": "CC BY-SA 2.0",
+        "licencaUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "paginaCommons": "https://commons.wikimedia.org/wiki/File:Bronchopneumonia.jpg"
+      },
+      "modalidade": "macro",
+      "enunciado": "¿Cuál es el diagnóstico de este hallazgo?",
+      "correta": "Bronconeumonía",
+      "distratores": [
+        "Aspergiloma",
+        "Neumonía organizada criptogénica",
+        "Quiste broncogénico"
+      ],
+      "origemDistratores": "pool",
+      "explicacao": "Consolidación en focos parcheados centrados en las vías aéreas, a diferencia de la neumonía lobar, que afecta el lóbulo de forma homogénea.",
+      "descricaoOriginal": "Bronchopneumonia",
+      "revisar": false,
+      "motivoRevisao": null
+    },
+    {
+      "id": "7622128",
+      "imagem": {
+        "arquivo": "7622128-aspergilloma-complicating-sarcoidosis.jpg",
+        "imagemUrl": "https://upload.wikimedia.org/wikipedia/commons/0/08/Aspergilloma_complicating_sarcoidosis.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+      },
+      "atribuicao": {
+        "autor": "Yale Rosen",
+        "licenca": "CC BY-SA 2.0",
+        "licencaUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "paginaCommons": "https://commons.wikimedia.org/wiki/File:Aspergilloma_complicating_sarcoidosis.jpg"
+      },
+      "modalidade": "macro",
+      "enunciado": "¿Cuál es el diagnóstico de este hallazgo?",
+      "correta": "Aspergiloma",
+      "distratores": [
+        "Infarto pulmonar hemorrágico",
+        "Hipertensión pulmonar",
+        "Carcinoma de células pequeñas de pulmón"
+      ],
+      "origemDistratores": "pool",
+      "explicacao": "Bola fúngica que coloniza una cavidad pulmonar preexistente; aquí, una cavidad residual de sarcoidosis.",
+      "descricaoOriginal": "Aspergilloma complicating sarcoidosis\nAspergillomas complicating sarcoidosis usually reside in ectatic bronchi whereas those complicating tuberculosis usually reside in cavities resulting from parenchymal necrosis.",
+      "revisar": false,
+      "motivoRevisao": null
+    },
+    {
+      "id": "7621826",
+      "imagem": {
+        "arquivo": "7621826-recent-hemorrhagic-infarcts.jpg",
+        "imagemUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Recent_hemorrhagic_infarcts.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+      },
+      "atribuicao": {
+        "autor": "Yale Rosen",
+        "licenca": "CC BY-SA 2.0",
+        "licencaUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "paginaCommons": "https://commons.wikimedia.org/wiki/File:Recent_hemorrhagic_infarcts.jpg"
+      },
+      "modalidade": "macro",
+      "enunciado": "¿Cuál es el diagnóstico de este hallazgo?",
+      "correta": "Infarto pulmonar hemorrágico",
+      "distratores": [
+        "Impactación mucoide bronquial",
+        "Consolidación pulmonar",
+        "Bronquiectasias"
+      ],
+      "origemDistratores": "pool",
+      "explicacao": "Áreas cuneiformes hemorrágicas de base pleural, típicas del infarto por tromboembolismo en un pulmón con circulación doble.",
+      "descricaoOriginal": "Recent hemorrhagic infarcts",
+      "revisar": false,
+      "motivoRevisao": null
+    },
+    {
+      "id": "17348052",
+      "imagem": {
+        "arquivo": "17348052-mucoid-impaction-of-bronchi.jpg",
+        "imagemUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/56/Mucoid_impaction_of_bronchi.jpg/1280px-Mucoid_impaction_of_bronchi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+      },
+      "atribuicao": {
+        "autor": "Yale Rosen",
+        "licenca": "CC BY-SA 2.0",
+        "licencaUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "paginaCommons": "https://commons.wikimedia.org/wiki/File:Mucoid_impaction_of_bronchi.jpg"
+      },
+      "modalidade": "macro",
+      "enunciado": "¿Cuál es el diagnóstico de este hallazgo?",
+      "correta": "Impactación mucoide bronquial",
+      "distratores": [
+        "Neumonía organizada criptogénica",
+        "Quiste broncogénico",
+        "Bronconeumonía"
+      ],
+      "origemDistratores": "pool",
+      "explicacao": "Bronquios rellenos y distendidos por tapones de moco espeso.",
+      "descricaoOriginal": "Mucoid impaction of bronchi\nThe bronchi of this resected lobe are markedly distended with mucous. This is a manifestation of allergic bronchopulmonary aspergillosis.",
+      "revisar": false,
+      "motivoRevisao": null
+    },
+    {
+      "id": "17362507",
+      "imagem": {
+        "arquivo": "17362507-cryptogenic-organizing-pneumonia-cop-3.jpg",
+        "imagemUrl": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Cryptogenic_organizing_pneumonia_%28COP%29_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+      },
+      "atribuicao": {
+        "autor": "Yale Rosen",
+        "licenca": "CC BY-SA 2.0",
+        "licencaUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "paginaCommons": "https://commons.wikimedia.org/wiki/File:Cryptogenic_organizing_pneumonia_(COP)_3.jpg"
+      },
+      "modalidade": "macro",
+      "enunciado": "¿Cuál es el diagnóstico de este hallazgo?",
+      "correta": "Neumonía organizada criptogénica",
+      "distratores": [
+        "Hipertensión pulmonar",
+        "Carcinoma de células pequeñas de pulmón",
+        "Aspergiloma"
+      ],
+      "origemDistratores": "pool",
+      "explicacao": "Tapones de tejido conjuntivo laxo que rellenan los espacios aéreos distales, sin causa identificable.",
+      "descricaoOriginal": "Cryptogenic organizing pneumonia (COP)\nThis wedge lung biopsy shows a pale area of nodular consolidation typical of the macroscopic appearance of organizing pneumonia.",
+      "revisar": false,
+      "motivoRevisao": null
+    },
+    {
+      "id": "7621863",
+      "imagem": {
+        "arquivo": "7621863-pulmnary-arterial-atherosclerosis-pulmonary-hypertension.jpg",
+        "imagemUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/Pulmnary_arterial_atherosclerosis-Pulmonary_hypertension.jpg/1280px-Pulmnary_arterial_atherosclerosis-Pulmonary_hypertension.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+      },
+      "atribuicao": {
+        "autor": "Yale Rosen",
+        "licenca": "CC BY-SA 2.0",
+        "licencaUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "paginaCommons": "https://commons.wikimedia.org/wiki/File:Pulmnary_arterial_atherosclerosis-Pulmonary_hypertension.jpg"
+      },
+      "modalidade": "macro",
+      "enunciado": "¿Cuál es el diagnóstico de este hallazgo?",
+      "correta": "Hipertensión pulmonar",
+      "distratores": [
+        "Consolidación pulmonar",
+        "Bronquiectasias",
+        "Infarto pulmonar hemorrágico"
+      ],
+      "origemDistratores": "pool",
+      "explicacao": "Ateroesclerosis de la arteria pulmonar: un hallazgo que solo aparece bajo presión crónicamente elevada en el lecho pulmonar.",
+      "descricaoOriginal": "Pulmnary arterial atherosclerosis-Pulmonary hypertension",
+      "revisar": false,
+      "motivoRevisao": null
+    },
+    {
+      "id": "19921845",
+      "imagem": {
+        "arquivo": "19921845-consolidation-of-lung.jpg",
+        "imagemUrl": "https://upload.wikimedia.org/wikipedia/commons/0/01/Consolidation_of_lung.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+      },
+      "atribuicao": {
+        "autor": "Netha Hussain",
+        "licenca": "CC BY-SA 3.0",
+        "licencaUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "paginaCommons": "https://commons.wikimedia.org/wiki/File:Consolidation_of_lung.jpg"
+      },
+      "modalidade": "macro",
+      "enunciado": "¿Cuál es el diagnóstico de este hallazgo?",
+      "correta": "Consolidación pulmonar",
+      "distratores": [
+        "Quiste broncogénico",
+        "Bronconeumonía",
+        "Impactación mucoide bronquial"
+      ],
+      "origemDistratores": "pool",
+      "explicacao": "Parénquima de aspecto sólido y sin aireación, resultado del relleno alveolar por exudado.",
+      "descricaoOriginal": "Gross specimen of the lung showing consolidation",
+      "revisar": false,
+      "motivoRevisao": null
+    },
+    {
+      "id": "31127609",
+      "imagem": {
+        "arquivo": "31127609-bronchogenic-cyst-5761920503.jpg",
+        "imagemUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4f/Bronchogenic_cyst_%285761920503%29.jpg/1280px-Bronchogenic_cyst_%285761920503%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+      },
+      "atribuicao": {
+        "autor": "Yale Rosen from USA",
+        "licenca": "CC BY-SA 2.0",
+        "licencaUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "paginaCommons": "https://commons.wikimedia.org/wiki/File:Bronchogenic_cyst_(5761920503).jpg"
+      },
+      "modalidade": "macro",
+      "enunciado": "¿Cuál es el diagnóstico de este hallazgo?",
+      "correta": "Quiste broncogénico",
+      "distratores": [
+        "Carcinoma de células pequeñas de pulmón",
+        "Aspergiloma",
+        "Neumonía organizada criptogénica"
+      ],
+      "origemDistratores": "pool",
+      "explicacao": "Quiste congénito derivado del brote bronquial, revestido por epitelio respiratorio.",
+      "descricaoOriginal": "This cyst is lined by respiratory and squamous epithelium. Residual mucoid content is present in the upper right corner.",
+      "revisar": false,
+      "motivoRevisao": null
+    }
+  ]
+}

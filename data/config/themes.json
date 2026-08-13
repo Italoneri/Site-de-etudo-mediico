@@ -1,0 +1,138 @@
+{
+  "_comentario": "Mapa tema -> categorias do Wikimedia Commons. O campo rotulo e o nome EM ESPANHOL exibido ao usuario; as categorias ficam em INGLES porque e assim que existem no Commons. Edite livremente. A ordem importa: um arquivo que aparece em mais de um tema fica com o PRIMEIRO tema desta lista (por isso 'figado' vem antes de 'tgi', e 'ginecologico' antes de 'rim').",
+
+  "userAgentApp": "PathoQuizStudy/1.0",
+
+  "maxDepth": 3,
+  "requestDelayMs": 350,
+
+  "licencasAceitas": [
+    "^cc0",
+    "^cc by",
+    "^cc-by",
+    "^public domain",
+    "^pd-",
+    "^attribution"
+  ],
+
+  "_categoriasIgnoradas": "Galhos podados durante a varredura. 'Diseases and disorders of...' e 'Symptoms' trazem fotos de sinais clínicos em pacientes (espirro, epistaxe, postura), não espécimes. Regex, casa contra o nome da categoria.",
+  "categoriasIgnoradas": [
+    "^Diseases and disorders of the .* system$",
+    "^Symptoms",
+    "^Signs ",
+    "^People with",
+    "^Patients",
+    "^Medical equipment",
+    "^Surgery of",
+    "^Diagrams",
+    "^Illustrations",
+    "^Animations",
+    "^Videos"
+  ],
+
+  "modalidades": {
+    "micro": ["histopatholog", "histolog", "micrograph", "photomicrograph", "h&e", "hematoxylin", "magnification", "high power", "low power", "biopsy slide", "immunostain", "immunohistochem"],
+    "radiologia": ["radiograph", "x-ray", "xray", "ct scan", "computed tomography", "mri", "magnetic resonance", "ultrasound", "sonograph", "angiogram", "scintigraph"]
+  },
+
+  "temas": [
+    {
+      "slug": "figado",
+      "rotulo": "Hígado y vías biliares",
+      "categorias": ["Liver pathology", "Diseases and disorders of liver"]
+    },
+    {
+      "slug": "ginecologico",
+      "rotulo": "Aparato reproductor femenino",
+      "categorias": ["Gynecologic pathology"]
+    },
+    {
+      "slug": "rim",
+      "rotulo": "Riñón y vías urinarias",
+      "categorias": [
+        "Urological pathology",
+        "Uropathology",
+        "Histopathology of the genitourinary system",
+        "Gross pathology of the genitourinary system",
+        "Pathology of the genitourinary system"
+      ]
+    },
+    {
+      "slug": "pulmao",
+      "rotulo": "Pulmón y vías respiratorias",
+      "categorias": [
+        "Gross pathology of the respiratory tract",
+        "Gross pathology of the respiratory system",
+        "Histopathology of the respiratory tract",
+        "Lung pathology",
+        "Files from Yale Rosen Flickr stream"
+      ]
+    },
+    {
+      "slug": "coracao",
+      "rotulo": "Corazón y vasos",
+      "categorias": [
+        "Cardiovascular pathology",
+        "Histopathology of the circulatory system",
+        "Gross pathology of the circulatory system"
+      ]
+    },
+    {
+      "slug": "tgi",
+      "rotulo": "Tracto gastrointestinal",
+      "categorias": [
+        "Diseases and disorders of gastrointestinal tract",
+        "Histopathology of the digestive system",
+        "Gross pathology of the digestive system"
+      ]
+    },
+    {
+      "slug": "snc",
+      "rotulo": "Sistema nervioso",
+      "categorias": [
+        "Neuropathology",
+        "Histopathology of the nervous system",
+        "Gross pathology of the nervous system"
+      ]
+    },
+    {
+      "slug": "pele",
+      "rotulo": "Piel",
+      "categorias": [
+        "Dermatopathology",
+        "Histopathology of skin and subcutaneous tissue",
+        "Gross pathology of skin and subcutaneous tissue"
+      ]
+    },
+    {
+      "slug": "endocrino",
+      "rotulo": "Sistema endocrino",
+      "categorias": [
+        "Endocrine pathology",
+        "Histopathology of endocrine, metabolic and nutritional diseases"
+      ]
+    },
+    {
+      "slug": "hematopatologia",
+      "rotulo": "Sangre, ganglio linfático y bazo",
+      "categorias": [
+        "Pathology of lymphatic system",
+        "Histopathology of the blood and blood-forming organs and certain disorders involving the immune mechanism",
+        "Gross pathology of the blood and blood-forming organs and certain disorders involving the immune mechanism"
+      ]
+    },
+    {
+      "slug": "osso_partes_moles",
+      "rotulo": "Hueso y partes blandas",
+      "categorias": [
+        "Pathology of the musculoskeletal system",
+        "Histopathology of the musculoskeletal system and connective tissue"
+      ]
+    },
+    {
+      "slug": "cabeca_pescoco",
+      "rotulo": "Cabeza y cuello",
+      "categorias": ["Head and neck pathology"]
+    }
+  ]
+}

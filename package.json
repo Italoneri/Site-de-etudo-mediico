@@ -1,0 +1,29 @@
+{
+  "name": "pathoquiz",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "App pessoal de estudo de patologia por reconhecimento de imagem (Wikimedia Commons + Anthropic API)",
+  "workspaces": ["web"],
+  "scripts": {
+    "ingest": "tsx scripts/ingest-commons.ts",
+    "generate": "tsx scripts/generate-questions.ts",
+    "publish": "tsx scripts/publish-assets.ts",
+    "dev": "npm run publish && npm run dev --workspace web",
+    "build": "npm run publish && npm run build --workspace web",
+    "preview": "npm run preview --workspace web",
+    "test": "vitest run"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.2",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2",
+    "vitest": "^2.1.8"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.68.0",
+    "dotenv": "^16.4.7",
+    "p-limit": "^6.2.0",
+    "zod": "^3.24.1"
+  }
+}

@@ -1,0 +1,19 @@
+node_modules/
+dist/
+.env
+.env.local
+
+# Saída bruta da ingestão — regenerável com `npm run ingest`
+data/raw/
+
+# Imagens baixadas — regeneráveis com `npm run ingest`. Fora do versionamento
+# porque 60 imagens já dão 26 MB e a coleção completa passa de 1 GB. Sem elas,
+# o app cai na URL do Commons (ver ImagemComCredito) até a ingestão rodar.
+data/images/
+
+# Assets publicados — regeneráveis com `npm run publish`
+web/public/data/
+
+.DS_Store
+*.log
+web/tsconfig.tsbuildinfo
