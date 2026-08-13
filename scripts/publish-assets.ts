@@ -27,19 +27,25 @@ async function existe(caminho: string): Promise<boolean> {
 }
 
 async function main(): Promise<void> {
-  // Sem banco gerado ainda (falta ANTHROPIC_API_KEY), cai no seed curado à mão
-  // para que o app seja testável desde o primeiro clone.
-  const gerados = await listarBancos(DIR_QUESTOES);
-  const origem = gerados.length > 0 ? DIR_QUESTOES : DIR_SEED;
-  const arquivos = gerados.length > 0 ? gerados : await listarBancos(DIR_SEED);
-
-  if (arquivos.length === 0) {
-    console.error("Nada para publicar: data/questions/ e data/seed/ estão vazios.");
-    process.exit(1);
+  // A escolha é por tema, não por pasta: um tema cujo banco gerado ficou sem
+  // perguntas jogáveis cai no seed curado à mão em vez de sumir do app.
+  const candidatos = new Map<string, { caminho: string; doSeed: boolean }>();
+  for (const arquivo of await listarBancos(DIR_SEED)) {
+    candidatos.set(arquivo, { caminho: path.join(DIR_SEED, arquivo), doSeed: true });
+  }
+  for (const arquivo of await listarBancos(DIR_QUESTOES)) {
+    const caminho = path.join(DIR_QUESTOES, arquivo);
+    const banco = bancoPerguntasSchema.parse(await lerJson(caminho));
+    if (banco.perguntas.some((p) => !p.revisar)) {
+      candidatos.set(arquivo, { caminho, doSeed: false });
+    } else if (candidatos.has(arquivo)) {
+      console.warn(`   ${arquivo}: banco gerado sem perguntas jogáveis, usando o seed`);
+    }
   }
 
-  if (origem === DIR_SEED) {
-    console.log("Usando data/seed/ (banco curado à mão). Rode `npm run generate` para o banco completo.");
+  if (candidatos.size === 0) {
+    console.error("Nada para publicar: data/questions/ e data/seed/ estão vazios.");
+    process.exit(1);
   }
 
   await mkdir(path.join(DIR_PUBLICO, "images"), { recursive: true });
@@ -48,8 +54,8 @@ async function main(): Promise<void> {
   let imagensCopiadas = 0;
   const imagensFaltando: string[] = [];
 
-  for (const arquivo of arquivos) {
-    const banco = bancoPerguntasSchema.parse(await lerJson(path.join(origem, arquivo)));
+  for (const { caminho, doSeed } of candidatos.values()) {
+    const banco = bancoPerguntasSchema.parse(await lerJson(caminho));
 
     // Só o que é jogável vai para o app; as marcadas para revisão ficam no
     // arquivo-fonte, fora do caminho do estudante.
@@ -79,7 +85,7 @@ async function main(): Promise<void> {
       totalPerguntas: jogaveis.length,
       arquivo: `${banco.tema}.json`,
     });
-    console.log(`   ${banco.temaRotulo}: ${jogaveis.length} perguntas`);
+    console.log(`   ${banco.temaRotulo}: ${jogaveis.length} perguntas${doSeed ? " (seed)" : ""}`);
   }
 
   await escreverJson(path.join(DIR_PUBLICO, "index.json"), {

@@ -109,6 +109,19 @@ const FERRAMENTA_PERGUNTA = {
   },
 } as const;
 
+/**
+ * Vinte falhas idênticas de billing viram uma linha. O que importa é a causa
+ * distinta, não a contagem de imagens que tropeçaram nela.
+ */
+function resumirFalhas(falhas: string[]): string[] {
+  const porCausa = new Map<string, number>();
+  for (const falha of falhas) {
+    const causa = /"message":"([^"]+)"/.exec(falha)?.[1] ?? falha.split(": ").slice(1).join(": ") ?? falha;
+    porCausa.set(causa, (porCausa.get(causa) ?? 0) + 1);
+  }
+  return [...porCausa].map(([causa, n]) => (n > 1 ? `${causa} (${n}x)` : causa));
+}
+
 function materialDe(imagem: Imagem): string {
   const titulo = imagem.titulo.replace(/^File:/, "").replace(/\.[a-z0-9]+$/i, "");
   return [
@@ -279,6 +292,17 @@ async function main(): Promise<void> {
       }
     }
 
+    const falhas = [...falhasExtracao, ...falhasPergunta];
+
+    // Uma rodada que falhou inteira (sem créditos, rede fora, chave inválida)
+    // não pode apagar o banco anterior: sem isso, uma falha de billing derruba
+    // o app inteiro.
+    if (perguntas.length === 0 && falhas.length > 0) {
+      console.error(`   nenhuma pergunta gerada — banco anterior preservado`);
+      for (const motivo of resumirFalhas(falhas)) console.error(`     ! ${motivo}`);
+      continue;
+    }
+
     const jogaveis = perguntas.filter((p) => !p.revisar);
     const banco2: BancoPerguntas = {
       tema: tema.slug,
@@ -291,7 +315,7 @@ async function main(): Promise<void> {
 
     await escreverJson(path.join(RAIZ, "data", "questions", `${tema.slug}.json`), banco2);
     console.log(`   ${jogaveis.length} perguntas jogáveis, ${perguntas.length - jogaveis.length} marcadas para revisar`);
-    for (const falha of [...falhasExtracao, ...falhasPergunta]) console.warn(`     ! ${falha}`);
+    for (const motivo of resumirFalhas(falhas)) console.warn(`     ! ${motivo}`);
   }
 
   console.log("\nPronto. Bancos em data/questions/. Rode: npm run dev");
